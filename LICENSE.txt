@@ -1,0 +1,51 @@
+Flight Deck v11.7.7 — Personal Use Licence
+Official Stable 2027 • Dolphin River • 200 Falls • 29 December 2026
+
+Deven (GitHub account DevonshireRoad8888One) offers these terms for the
+rights Deven controls in this simulator, its documentation and artwork.
+The respective rights holders retain ownership. Third-party materials,
+including the embedded fonts, remain under their own licences. Nothing
+here limits rights granted independently or protected by mandatory law.
+
+1. Your personal copy
+If you received this package from Deven or an authorized source, you may
+install and run it free of charge on your own devices for personal,
+non-commercial recreation. You may make private backup copies, including
+on a USB drive. This permission is personal and non-transferable.
+
+2. Sharing your flights
+You may record your own flights and share screenshots and videos of them
+publicly, including on YouTube, for non-commercial purposes. Monetized
+videos, sponsorships and other commercial uses require prior written
+permission. Clear any additional music or other material you supply.
+
+3. Sharing the software
+Deven may give copies directly to friends and other recipients. Unless
+Deven gives prior written permission, recipients may not sell, rent,
+sublicense, redistribute, upload or provide the package or its components
+to others, including modified copies or copies on USB drives. Do not
+publish the supplied gallery as standalone images or remove notices.
+For permission, contact Deven through the channel that supplied your copy.
+
+4. Flight and visual warning
+Fictional scenery and experimental aircraft behaviour are for entertainment
+only. Do not use Flight Deck for real-world flight training, navigation,
+flight planning, aircraft operation or safety decisions. Fireworks,
+lightning, flashing lights and rapid movement may cause discomfort or
+trigger seizures in susceptible viewers. Stop if you feel unwell.
+
+5. Warranty and liability
+To the extent permitted by applicable law, the package is provided as is,
+without express or implied warranties, including fitness for a particular
+purpose, merchantability or uninterrupted, error-free operation. Deven
+does not promise support, updates or fixes. Back up important data first.
+
+To the extent permitted by applicable law, Deven and the contributors
+exclude liability for losses or damages arising from use or inability to
+use the package, including loss of data, equipment damage or lost profits,
+whether in contract, negligence or otherwise. Nothing here limits any
+liability, warranty, remedy or other right that cannot lawfully be excluded.
+
+6. Choice
+Select “I accept” to agree before launching. If you disagree, decline and
+close the simulator. You may stop using it and delete your copies at any time.
